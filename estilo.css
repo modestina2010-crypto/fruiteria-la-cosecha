@@ -1,0 +1,40 @@
+body{
+    background-color: aquamarine;
+    margin: 0;
+}
+img{
+    height: 200px;
+    width: 200px;
+}
+.barra{
+    background-color: rgb(84, 170, 141);
+    height: 70px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+
+}
+.barra2{
+    background-color: rgb(26, 158, 114);
+    height: 300px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+
+}
+.barra3{
+    background-color: rgb(44, 99, 80);
+    height: 350px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+h1{
+    font-size: xx-large;
+}
